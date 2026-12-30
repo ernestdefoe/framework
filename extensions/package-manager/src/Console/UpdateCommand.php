@@ -204,7 +204,7 @@ class UpdateCommand extends AbstractCommand
         $withFlarum = in_array('flarum/core', $asked, true);
         $repinner = new Repin($this->paths->base.'/composer.json', $this->updates);
 
-        for ($checked = false; ; $checked = true) {
+        for ($checked = false;; $checked = true) {
             $named = $this->updates->withRefused($asked, $lock);
             $reasons = $this->whyFlarumStays($repinner, $named);
 
